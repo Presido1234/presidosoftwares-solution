@@ -77,28 +77,8 @@ async function handle(req, res) {
     };
 
     if (isOwner) {
-      if (emailServiceReady) {
-        user.verificationCode = makeCode();
-        user.verificationExpires = Date.now() + 15 * 60 * 1000;
-        const sent = await store.sendEmail(
-          email,
-          "Verify your PresidoSoftwaresSolution admin email",
-          "Your verification code is " + user.verificationCode + "\n\nIt expires in 15 minutes.\n\nWe serve you better.\nPresidoSoftwaresSolution"
-        );
-        if (!sent) {
-          return store.json(res, 503, {
-            ok: false,
-            error: "verification_email_failed",
-            message: "We could not send the owner verification email. Configure email delivery and try again."
-          });
-        }
-      } else {
-        return store.json(res, 403, {
-          ok: false,
-          error: "verification_unavailable",
-          message: "Owner verification is not available yet. Configure email delivery and try again."
-        });
-      }
+      // Owner is verified immediately without email delivery
+      user.emailVerified = true;
     } else if (!emailServiceReady) {
       // Visitors can still create an account immediately; they have no admin privileges.
       user.emailVerified = true;
