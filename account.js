@@ -2,6 +2,15 @@
 (function () {
   "use strict";
 
+  function togglePassword(id) {
+    const input = document.getElementById(id);
+    if (input.type === "password") {
+      input.type = "text";
+    } else {
+      input.type = "password";
+    }
+  }
+
   const AUTH_ENDPOINT = "/api/auth";
 
   function byId(id) { return document.getElementById(id); }

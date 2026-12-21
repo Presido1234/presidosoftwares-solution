@@ -310,6 +310,13 @@ p { color: var(--muted); font-size: 1rem; }
 .contact-form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); }
 .form-row { margin-bottom: 18px; }
 .form-row label { display: block; font-family: var(--font-sub); font-size: 0.9rem; font-weight: 600; margin-bottom: 7px; color: var(--ink); }
+.form-row .toggle-password {
+  color: var(--coral-deep);
+  font-size: 0.78rem;
+  float: right;
+  cursor: pointer;
+  line-height: 1.5;
+}
 .form-row input, .form-row select, .form-row textarea {
   width: 100%; background: var(--white); border: 1px solid var(--line); border-radius: 10px;
   color: var(--ink); padding: 12px 14px; font: inherit; font-size: 1rem; outline: none;

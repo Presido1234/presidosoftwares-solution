@@ -60,7 +60,7 @@
             <form id="signup-form" novalidate>
               <div class="form-row"><label for="signup-name">Full name</label><input id="signup-name" name="name" type="text" autocomplete="name" required /></div>
               <div class="form-row"><label for="signup-email">Email address</label><input id="signup-email" name="email" type="email" autocomplete="email" required /></div>
-              <div class="form-row"><label for="signup-password">Password</label><input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required /></div>
+              <div class="form-row"><label for="signup-password">Password</label><input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required /> <span class="toggle-password" onclick="togglePassword('signup-password')">Show</span></div>
               <button class="btn btn-primary btn-block" type="submit">Create account <svg class="arrow-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               <p class="form-status" id="signup-status" role="status" aria-live="polite"></p>
             </form>
@@ -69,7 +69,7 @@
             <h2>Already registered?</h2>
             <form id="login-form" novalidate>
               <div class="form-row"><label for="login-email">Email address *</label><input id="login-email" name="email" type="email" autocomplete="email" required /></div>
-              <div class="form-row"><label for="login-password">Password *</label><input id="login-password" name="password" type="password" autocomplete="current-password" required /></div>
+              <div class="form-row"><label for="login-password">Password *</label><input id="login-password" name="password" type="password" autocomplete="current-password" required /> <span class="toggle-password" onclick="togglePassword('login-password')">Show</span></div>
               <button class="btn btn-green btn-block" type="submit">Sign in</button>
               <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
             </form>
