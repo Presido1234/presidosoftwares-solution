@@ -49,7 +49,7 @@ Enable **Web Analytics** on the target Vercel project; otherwise `/api/stats` re
 
 - Everyone may view the website and create an account.
 - Visitor accounts never receive admin rights.
-- Admin rights are granted only server-side when the signed-in account is the **verified owner** of `olobadeidowu001@gmail.com`.
+- Admin rights are granted only server-side when the signed-in account is the **verified owner** of `olobadeidowu@gmail.com`.
 - Verification happens only through the code sent to that email.
 - Entering the email during signup alone does **not** grant admin access.
 
