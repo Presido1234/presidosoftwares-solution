@@ -3,17 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Account | PresidoSoftwaresSolution</title>
-  <meta name="description" content="Create a PresidoSoftwaresSolution account, sign in, and manage your quote basket. Admin access belongs only to the verified business owner." />
+  <title>PresidoSoftwaresSolution | Account</title>
+  <meta name="description" content="PresidoSoftwaresSolution - Website development, app development, and software installation in Abeokuta, Ogun State, Nigeria" />
   <meta name="theme-color" content="#e86355" />
-  <meta name="robots" content="noindex,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&amp;family=Nunito+Sans:wght@400..700&amp;family=Work+Sans:wght@400..700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script src="analytics.js" defer></script>
-  <script src="site-content.js" defer></script>
-  <script src="script.js" defer></script>
-  <script src="account.js" defer></script>
 </head>
 <body data-page="account">
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="top">
@@ -29,8 +28,8 @@
         <li><a class="nav-link" href="portfolio.html" data-page="portfolio">Portfolio</a></li>
         <li><a class="nav-link" href="about.html" data-page="about">About</a></li>
         <li><a class="nav-link" href="contact.html" data-page="contact">Contact</a></li>
-        <li><a class="nav-link active" href="account.html" data-page="account" id="account-nav-link">Account</a></li>
-        <li><a class="nav-link" href="cart.html" data-page="cart" id="cart-nav-link">Quote basket <span class="basket-count">0</span></a></li>
+        <li><a class="nav-link active" href="account.html" data-page="account">Account</a></li>
+        <li><a class="nav-link" href="cart.html" data-page="cart">Quote basket <span class="basket-count">0</span></a></li>
       </ul>
       <a class="btn btn-sm nav-cta" href="contact.html#quote">Get a free quote</a>
     </nav>
@@ -40,60 +39,27 @@
     <section class="page-hero">
       <div class="container">
         <p class="breadcrumb"><a href="index.html">Home</a> / Account</p>
-        <p class="eyebrow">Get started</p>
-        <h1>Build your business with us.</h1>
-        <p class="lede">Create an account and let us build your business.</p>
+        <p class="eyebrow">Account Information</p>
+        <h1>Account Access</h1>
+        <p class="lede">The account feature is currently unavailable. Please contact us directly for quotes and inquiries.</p>
       </div>
     </section>
 
     <section class="section" aria-labelledby="account-title">
-      <div class="container account-grid">
-        <div>
-          <h2 id="account-title" class="sr-only">Account access</h2>
-
-          <div class="account-card reveal" id="signed-out-panel">
-            <h2>Create an account</h2>
-            <p>It is free. Your account keeps your details ready for future quote requests.</p>
-            <form id="signup-form" novalidate>
-              <div class="form-row"><label for="signup-name">Full name</label><input id="signup-name" name="name" type="text" autocomplete="name" required /></div>
-              <div class="form-row"><label for="signup-email">Email address</label><input id="signup-email" name="email" type="email" autocomplete="email" required /></div>
-              <div class="form-row"><label for="signup-password">Password</label><input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required /> <span class="eye-icon" onclick="togglePassword('signup-password')" aria-label="Toggle password visibility"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M1 12s4-8 12-8 12 8 12 8-4 8-12 8-12-8-12-8zm14.41-4.53c.39-.39.39-.1 1.18.12l2.83 2.83m-2.1 3.98l.07.06C16.8 7.4 15.43 6.75 13.99 6.32l1.45-1.45C15.4 4.13 13.82 3.55 11.97 3.57c-1.81 0-3.36.97-4.38 2.47l-1.45 1.45C8.08 9.65 6.6 11.26 4.94 13.08l-1.53 1.53C6.17 16.05 4.59 17.61 2.86 18.38c-1.73-1.73-2.85-4.04-3.18-6.29l1.08-1.08zm-4.38 5.09l-1.08-1.08m1.34 4.8l-1.08 1.08m4.55-2.37l-1.08-1.08m-5.62 5.62l-1.08 1.08m1.08-1.08L13.99 17.95" fill="currentColor" /></svg></span></div>
-              <button class="btn btn-primary btn-block" type="submit">Create account <svg class="arrow-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6M8 6h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-              <p class="form-status" id="signup-status" role="status" aria-live="polite"></p>
-            </form>
+      <div class="container">
+        <div class="container account-grid">
+          <div>
+            <h2 id="account-title" class="sr-only">Account access status</h2>
+            <p>Account creation and sign-in are currently disabled. This website is available for all visitors to browse services, view portfolio work, and contact us for quotes.</p>
+            <p>If you need a quote, please <a href="contact.html#quote">get in touch</a> or call <a href="tel:+2348139390725">+234 813 939 0725</a>.</p>
           </div>
 
-          <div class="account-card reveal" id="verify-panel" hidden>
-            <h2>Verify your email</h2>
-            <p id="verify-message">Enter the verification code sent to your email address.</p>
-            <form id="verify-form" novalidate>
-              <div class="form-row"><label for="verify-email">Email address *</label><input id="verify-email" name="email" type="email" autocomplete="email" required /></div>
-              <div class="form-row"><label for="verify-code">Verification code *</label><input id="verify-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" required /></div>
-              <button class="btn btn-primary btn-block" type="submit">Verify and sign in</button>
-              <p class="form-status" id="verify-status" role="status" aria-live="polite"></p>
-            </form>
-            <button class="btn btn-sm btn-ghost" type="button" id="resend-code">Resend code</button>
-            <p class="form-status" id="resend-status" role="status" aria-live="polite"></p>
-          </div>
-
-          <div class="account-card reveal" id="signed-in-panel" hidden>
-            <p class="eyebrow">Signed in</p>
-            <h2>Hello, <span id="account-name">there</span>.</h2>
-            <p id="account-email"></p>
-            <p><span class="role-badge" id="account-role">Visitor</span> <span id="account-verified"></span></p>
-            <div class="account-actions">
-              <a class="btn btn-primary" href="cart.html">Open quote basket</a>
-              <a class="btn btn-green" id="admin-link" href="admin.html" hidden>Open admin panel</a>
-              <button class="btn btn-ghost" type="button" id="logout-button">Sign out</button>
-            </div>
-            <p class="form-status" id="account-status" role="status" aria-live="polite"></p>
-          </div>
+          <aside class="account-aside reveal">
+            <div class="feature"><span class="feature-num">01</span><h3>Browse the site</h3><p>No account needed - view all pages, services, and portfolio instantly.</p></div>
+            <div class="feature"><span class="feature-num">02</span><h3>Get a quote</h3><p>Use the contact form or WhatsApp to request a free quote.</p></div>
+            <p class="promise"><span aria-hidden="true">✓</span> We reply within one business day.</p>
+          </aside>
         </div>
-
-        <aside class="account-aside reveal">
-          <div class="feature"><span class="feature-num">01</span><h3>Quotes, not payments</h3><p>Your basket collects services for one quote request. There is no payment checkout.</p></div>
-          <p class="promise"><span aria-hidden="true">✓</span> We reply within one business day.</p>
-        </aside>
       </div>
     </section>
 
@@ -119,5 +85,9 @@
     </div>
     <div class="container footer-bottom"><p>© <span class="year">2026</span> PresidoSoftwaresSolution. All rights reserved.</p><p><a href="privacy.html">Privacy policy</a> · <span>We serve you better.</span></p></div>
   </footer>
+
+  <script src="analytics.js" defer></script>
+  <script src="site-content.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
