@@ -81,7 +81,7 @@ These still need real business information:
 
 - Business email: `olobadeidowu@gmail.com`
 - Working hours and precise street address in Abeokuta, Ogun State (city is confirmed; street is still a placeholder)
-- Social profile URLs (`facebook.com/yourpage`, etc.)
+- Social profile URLs (`facebook.com/itzpresido`, etc.)
 - Testimonials and client names
 - Portfolio projects, images and results
 - About story and team details/photos
