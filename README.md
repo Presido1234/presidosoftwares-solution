@@ -79,7 +79,7 @@ If neither Blob storage nor email is configured, the browser opens the visitor's
 
 These still need real business information:
 
-- Business email: `info@presidosoftwaressolution.com`
+- Business email: `olobadeidowu@gmail.com`
 - Working hours and precise street address in Abeokuta, Ogun State (city is confirmed; street is still a placeholder)
 - Social profile URLs (`facebook.com/yourpage`, etc.)
 - Testimonials and client names

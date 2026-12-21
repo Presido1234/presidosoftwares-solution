@@ -3,7 +3,7 @@
   "use strict";
 
   const FORM_ENDPOINT = "/api/quote";
-  const DEFAULT_EMAIL = "info@presidosoftwaressolution.com";
+  const DEFAULT_EMAIL = "olobadeidowu@gmail.com";
 
   function element(tag, className, text) {
     const node = document.createElement(tag);

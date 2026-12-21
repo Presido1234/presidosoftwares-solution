@@ -238,7 +238,7 @@
     });
 
     replaceInText(document.body, "08139390725", content.phoneLocal || "08139390725");
-    replaceInText(document.body, "info@presidosoftwaressolution.com", content.email || "info@presidosoftwaressolution.com");
+    replaceInText(document.body, "olobadeidowu@gmail.com", content.email || "olobadeidowu@gmail.com");
     replaceInText(document.body, "Abeokuta, Ogun State, Nigeria", content.address || "Abeokuta, Ogun State, Nigeria");
     replaceInText(document.body, "Monday – Friday, business hours", content.workingHours || "Monday – Friday, business hours");
 

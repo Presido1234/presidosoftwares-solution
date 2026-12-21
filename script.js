@@ -6,7 +6,7 @@
      CONFIG — replace BUSINESS_EMAIL with your real email address once
      the domain is confirmed. WhatsApp number is fixed to the one given.
   ------------------------------------------------------------------- */
-  const BUSINESS_EMAIL = "info@presidosoftwaressolution.com";
+  const BUSINESS_EMAIL = "olobadeidowu@gmail.com";
   const WHATSAPP_NUMBER = "2348139390725";
   const WHATSAPP_MESSAGE = "Hello PresidoSoftwaresSolution, I need a quote.";
   const FORM_ENDPOINT = "/api/quote"; // Vercel serverless function; falls back to email.
