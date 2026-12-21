@@ -272,20 +272,6 @@
     });
   }
 
-  function addAccountLink() {
-    if (document.getElementById("account-nav-link")) return;
-    var menu = document.getElementById("primary-menu");
-    if (!menu) return;
-    var li = document.createElement("li");
-    var link = document.createElement("a");
-    link.className = "nav-link";
-    link.id = "account-nav-link";
-    link.href = "account.html";
-    link.textContent = "Account";
-    li.appendChild(link);
-    menu.appendChild(li);
-  }
-
   function addBasketButton() {
     if (document.getElementById("basket-float")) return;
     var link = document.createElement("a");
@@ -384,7 +370,6 @@
       }
     };
 
-    addAccountLink();
     addBasketButton();
     window.addEventListener("ps:basket-change", updateBasketBadge);
 
