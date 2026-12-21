@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Default team portrait placeholder">
+  <rect width="800" height="500" fill="#f6f1ed"/>
+  <circle cx="400" cy="180" r="180" fill="#e86355" opacity="0.20"/>
+  <rect x="0" y="360" width="800" height="140" fill="#003827" opacity="0.08"/>
+  <circle cx="280" cy="210" r="66" fill="#003827"/>
+  <path d="M164 450a116 116 0 0 1 232 0Z" fill="#003827"/>
+  <circle cx="520" cy="210" r="66" fill="#003827" opacity="0.75"/>
+  <path d="M404 450a116 116 0 0 1 232 0Z" fill="#003827" opacity="0.75"/>
+  <rect x="330" y="60" width="140" height="10" rx="5" fill="#003827" opacity="0.25"/>
+  <rect x="360" y="88" width="80" height="8" rx="4" fill="#003827" opacity="0.18"/>
+</svg>

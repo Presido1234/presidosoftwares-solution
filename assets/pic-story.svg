@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Default team and workspace photo placeholder">
+  <rect width="800" height="500" fill="#f6f1ed"/>
+  <circle cx="660" cy="80" r="150" fill="#e86355" opacity="0.18"/>
+  <rect x="90" y="120" width="620" height="260" rx="18" fill="#003827"/>
+  <rect x="130" y="158" width="260" height="18" rx="9" fill="#f6f1ed" opacity="0.85"/>
+  <rect x="130" y="192" width="180" height="12" rx="6" fill="#f6f1ed" opacity="0.45"/>
+  <rect x="130" y="222" width="220" height="12" rx="6" fill="#f6f1ed" opacity="0.45"/>
+  <rect x="130" y="268" width="130" height="40" rx="20" fill="#e86355"/>
+  <rect x="470" y="158" width="200" height="184" rx="12" fill="#e86355" opacity="0.9"/>
+  <circle cx="570" cy="220" r="42" fill="#003827" opacity="0.55"/>
+  <path d="M510 322l40-46 30 34 26-28 34 40Z" fill="#003827" opacity="0.55"/>
+  <rect x="60" y="392" width="680" height="22" rx="11" fill="#003827" opacity="0.18"/>
+</svg>

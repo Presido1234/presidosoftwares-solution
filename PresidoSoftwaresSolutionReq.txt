@@ -1,0 +1,122 @@
+want to build a website for my business and my business is all about building and providing software solutions like website development,app development, software installations. My business name is PresidoSoftwaresSolution.
+
+motto: we serve you better.
+
+https://miro.com/welcome/K0o4TU1WZHFWN0pON1ZIZW5IQTc5d1IwTTgyMXM3RkZuR1lob1pvdUQ0VEZIaFJVVUZNQTJyUlJOY0VMMG9zVDdVeUUxaCt2MVF3Z3NDR1dPcHpFZW5jYUcyZmlJbWtoT0g4b00rY1VqRUlaMXEvQUk5KzNhTVB4em02V2VCZkEwa2FvK0V1Z0RXVzFReEtlOExEaExRPT0hdjE=?share_link_id=129532803256 micro invite link
+
+
+
+reqirements
+
+
+PresidoSoftwaresSolution website requirements
+Motto: We serve you better.
+1. Business goals
+Present PresidoSoftwaresSolution as a trusted provider of website development, app development, and software installation.
+Turn visitors into leads through a free quote request.
+Show proof of past work to build trust.
+2. Site structure
+Home
+Services, with three sub-pages: Website development, App development, Software installation
+Portfolio
+About us
+Contact and get a quote
+3. Global requirements
+Every page has the same navigation bar: Home, Services, Portfolio, About, Contact.
+Every page has the same footer: business name, contact details, social links.
+Every page ends with a clear call to action leading to the quote form.
+The motto "We serve you better" appears on the homepage hero and in the page intros.
+The site works on phones, tablets, and desktops.
+Brand colors, fonts, and button styles are consistent across pages.
+4. Page requirements
+Home
+Hero with the motto, a short description, and two buttons: Get a free quote and See our work.
+Three service cards linking to the service pages.
+Why choose us: reliable delivery, clear pricing, ongoing support.
+Two client testimonials.
+Quote call-to-action banner.
+Services
+Overview of the three offerings, each with a short description, three feature lines, and its own button.
+How we work: Discover, Plan, Build, Support.
+Banner for visitors unsure which service they need.
+Website development
+Hero with the button Start your website.
+What is included: design, development, hosting and care.
+Process: Discover, Design, Build, Launch.
+Timelines and starting prices.
+Quote banner.
+App development
+Hero with the button Discuss your app idea.
+What we build: Android and iOS, custom business apps, maintenance.
+Process: Idea, Prototype, Build and test, Release.
+Related case study.
+Quote banner.
+Software installation
+Hero with the button Book an installation.
+What we install: business software, systems and security, training and support.
+Process: Request, Schedule, Install and configure, Train and support.
+Support plans.
+Quote banner.
+Portfolio
+Filter by All, Websites, Apps, Installations.
+Grid of six project cards with image, name, problem, solution, result, and a link to a case study.
+Client testimonial and quote button.
+About us
+Company story and team photo.
+Three values: service first, quality, honesty.
+Team section with four members (photo, name, role).
+Quote button.
+Contact and get a quote
+Form fields: full name, email, phone, service needed (dropdown), budget range (dropdown), project details.
+Send request button.
+Direct contact card: phone 08139390725 (international format +234 813 939 0725), location Ogun State, Nigeria, email, working hours.
+What happens next: request reviewed, you are contacted, you receive a clear quote.
+Promise to reply within one business day.
+5. Business contact details
+Phone: 08139390725 (international format +234 813 939 0725)
+Location: Ogun State, Nigeria
+Show these in the footer of every page, on the Contact page, and in the Home page call to action.
+Phone number is a tap-to-call link on mobile.
+6. Integrations
+Communication
+WhatsApp: a "Chat on WhatsApp" button on every page, linked to 08139390725 (wa.me/2348139390725), with a pre-filled message such as "Hello PresidoSoftwaresSolution, I need a quote."
+Click-to-call: phone number links open the dialer on mobile.
+Business email: a professional address on your own domain (for example info@yourdomain), used for quote notifications and replies.
+Quote form
+Form submissions go to your business email and are also saved in a spreadsheet or database, so no lead is lost.
+Automatic confirmation email to the visitor: "We received your request and will reply within one business day."
+Spam protection on the form (CAPTCHA or honeypot field).
+Required fields: name, email or phone, service needed, project details.
+Location
+Google Maps embed on the Contact page showing Ogun State, Nigeria, with a "Get directions" link.
+Add a precise street address or town once confirmed.
+Social media
+Links in the footer to your business pages (Facebook, Instagram, LinkedIn, X), plus a WhatsApp Business link.
+Social share previews (title, description, image) for every page.
+Analytics and search
+Google Analytics to track visits and quote requests.
+Google Search Console and a sitemap file so the site is indexed.
+Google Business Profile listing for local search in Ogun State.
+Basic SEO: page titles, descriptions, and keywords such as "software development Ogun State" and "website developer Nigeria".
+Payments (optional, later)
+Nigerian payment gateway such as Paystack or Flutterwave for deposits and invoices.
+Naira (NGN) pricing display.
+Hosting and security
+Domain name (a .com or .com.ng) and web hosting, with SSL certificate (HTTPS).
+Regular backups and uptime monitoring.
+Privacy policy page covering stored form data, aligned with the Nigeria Data Protection Act.
+Optional extras
+Live chat widget.
+Newsletter signup.
+Blog or news section for tips and updates.
+7. Content still needed from you
+Business email and working hours (phone and location are now provided), plus a street address or town in Ogun State.
+Your company story, team names, roles, and photos.
+Project examples with results, and client testimonials.
+Pricing or price ranges and typical timelines.
+Logo and brand colors.
+Social media links.
+8. Open decisions
+Domain name and hosting.
+Whether the quote form sends email, saves to a database, or both.
+Technology choice (website builder or custom build).

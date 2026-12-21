@@ -1,0 +1,15 @@
+{
+  "name": "presidosoftwaressolution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PresidoSoftwaresSolution website with online admin panel, accounts, quote basket and Vercel Analytics.",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.x"
+  }
+}

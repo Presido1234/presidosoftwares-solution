@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Default office systems project image">
+  <rect width="800" height="500" fill="#f6f1ed"/>
+  <circle cx="100" cy="80" r="150" fill="#003827" opacity="0.10"/>
+  <circle cx="710" cy="450" r="140" fill="#e86355" opacity="0.18"/>
+  <path d="M400 70l210 76v130c0 122-88 190-210 224-122-34-210-102-210-224V146Z" fill="#003827"/>
+  <path d="M400 118l162 58v100c0 94-68 146-162 172-94-26-162-78-162-172V176Z" fill="#f6f1ed" opacity="0.12"/>
+  <path d="M334 254l46 46 96-108" fill="none" stroke="#e86355" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="240" r="120" fill="none" stroke="#e86355" stroke-width="6" opacity="0.55"/>
+  <rect x="150" y="390" width="120" height="14" rx="7" fill="#003827" opacity="0.18"/>
+  <rect x="530" y="390" width="120" height="14" rx="7" fill="#003827" opacity="0.18"/>
+</svg>

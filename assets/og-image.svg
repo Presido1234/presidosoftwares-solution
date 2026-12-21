@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="PresidoSoftwaresSolution — We serve you better">
+  <rect width="1200" height="630" fill="#f6f1ed"/>
+  <circle cx="1010" cy="110" r="260" fill="#e86355" opacity="0.18"/>
+  <circle cx="180" cy="590" r="230" fill="#003827" opacity="0.10"/>
+  <rect x="70" y="70" width="70" height="70" rx="20" fill="#e86355"/>
+  <path d="M91 118V92h20a13 13 0 0 1 0 26H91" fill="none" stroke="#003827" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="165" y="122" fill="#003827" font-family="Work Sans, Arial, sans-serif" font-size="34" font-weight="700">PresidoSoftwaresSolution</text>
+  <text x="70" y="270" fill="#003827" font-family="Bricolage Grotesque, Georgia, serif" font-size="86" font-weight="600">We serve you better.</text>
+  <text x="70" y="340" fill="#003827" opacity="0.72" font-family="Nunito Sans, Arial, sans-serif" font-size="32">Websites · Apps · Software installation</text>
+  <rect x="70" y="410" width="330" height="66" rx="33" fill="#e86355"/>
+  <text x="235" y="453" text-anchor="middle" fill="#003827" font-family="Work Sans, Arial, sans-serif" font-size="28" font-weight="700">Get a free quote</text>
+  <text x="70" y="555" fill="#003827" opacity="0.62" font-family="Nunito Sans, Arial, sans-serif" font-size="24">Abeokuta, Ogun State, Nigeria · +234 813 939 0725</text>
+</svg>
