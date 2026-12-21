@@ -616,7 +616,7 @@
         byId("admin-app").hidden = true;
         byId("admin-denied").hidden = false;
         byId("denied-message").textContent = user
-          ? "You are signed in as " + user.email + ". Admin access belongs only to the verified owner of olobadeidowu@gmail.com."
+          ? "You are signed in as " + user.email + ". Admin access belongs only to the verified owner of olobadeidowu001@gmail.com."
           : "Please sign in with the verified owner email to open this panel.";
         return;
       }
