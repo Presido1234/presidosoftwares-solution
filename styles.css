@@ -310,12 +310,16 @@ p { color: var(--muted); font-size: 1rem; }
 .contact-form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); }
 .form-row { margin-bottom: 18px; }
 .form-row label { display: block; font-family: var(--font-sub); font-size: 0.9rem; font-weight: 600; margin-bottom: 7px; color: var(--ink); }
-.form-row .toggle-password {
-  color: var(--coral-deep);
-  font-size: 0.78rem;
+.form-row .eye-icon {
   float: right;
+  margin-top: -28px;
   cursor: pointer;
-  line-height: 1.5;
+  padding: 4px;
+}
+.form-row .eye-icon svg {
+  width: 18px;
+  height: 18px;
+  color: var(--coral-deep);
 }
 .form-row input, .form-row select, .form-row textarea {
   width: 100%; background: var(--white); border: 1px solid var(--line); border-radius: 10px;
