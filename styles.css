@@ -17,9 +17,9 @@
   --radius: 18px;
   --radius-sm: 10px;
   --container: 1140px;
-  --font-display: "Bricolage Grotesque", "Recoleta", Georgia, sans-serif;
-  --font-sub: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-body: "Nunito Sans", "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sub: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   --font: var(--font-body);
 }
 
@@ -100,12 +100,12 @@ p { color: var(--muted); font-size: 1rem; }
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(246, 241, 237, 0.92);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid transparent;
-  transition: border-color .2s ease, background .2s ease;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 2px 12px rgba(0, 56, 39, 0.04);
+  transition: box-shadow .2s ease, border-color .2s ease;
 }
-.site-header.scrolled { border-bottom-color: var(--line); background: rgba(246, 241, 237, 0.98); }
+.site-header.scrolled { border-bottom-color: var(--line); box-shadow: 0 4px 20px rgba(0, 56, 39, 0.08); }
 .nav { min-height: 78px; display: flex; align-items: center; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-sub); font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; color: var(--ink); }
 .brand-mark { width: 34px; height: 34px; flex: 0 0 34px; }
@@ -562,7 +562,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .nav-menu {
     position: absolute; left: 0; right: 0; top: 100%;
     flex-direction: column; align-items: stretch; gap: 0;
-    background: var(--white); border-bottom: 1px solid var(--line);
+    background: #ffffff; border-bottom: 1px solid var(--line);
     padding: 10px 20px 18px; opacity: 0; visibility: hidden; transform: translateY(-8px);
     transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
   }
@@ -605,63 +605,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
   .btn, .nav-link, .filter-btn, .carousel-arrow, .carousel-dot, .testimonial, .project-card, .team-card, .value-card, .price-card, .step, .price-card, .promo-badge { transition: none !important; }
-}
-
-/* Dark mode (prefers-color-scheme: dark) */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --coral: #ff6b6b;
-    --coral-deep: #ff4a42;
-    --green-deep: #e0f2fe;
-    --cream: #0a192f;
-    --white: #0a192f;
-    --ink: #e0f2fe;
-    --muted: rgba(224, 242, 254, 0.7);
-    --line: rgba(224, 242, 254, 0.14);
-    --line-soft: rgba(224, 242, 254, 0.08);
-    --surface: #0a192f;
-    --surface-warm: rgba(25, 33, 42, 0.48);
-    --surface-green: rgba(224, 242, 254, 0.08);
-    --shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-  }
-  body {
-    color: var(--ink);
-    background: var(--cream);
-    background-image: radial-gradient(at 20% 20%, rgba(255, 107, 107, 0.04) 0, transparent 50%), radial-gradient(at 80% 80%, rgba(224, 242, 254, 0.04) 0, transparent 50%);
-  }
-  .site-header, .site-footer {
-    background: var(--green-deep);
-    color: var(--cream);
-  }
-  .site-footer .footer-links a, .site-footer .footer-contact li, .site-footer p {
-    color: rgba(246, 241, 237, 0.65);
-  }
-  .site-footer a:hover {
-    color: var(--coral);
-  }
-  .btn-ghost {
-    border-color: var(--line);
-    color: var(--ink);
-    background: var(--white);
-  }
-  .btn-ghost:hover {
-    border-color: var(--coral);
-    color: var(--coral-deep);
-  }
-  .btn-light {
-    background: var(--cream);
-    color: var(--green-deep);
-  }
-  .btn-outline-light {
-    border-color: rgba(246, 241, 237, 0.36);
-    color: var(--cream);
-  }
-  .btn-outline-light:hover {
-    background: rgba(246, 241, 237, 0.14);
-  }
-  .nav-menu {
-    background: var(--white);
-  }
 }
 
 @keyframes fade-in-up {
