@@ -384,6 +384,25 @@ p { color: var(--muted); font-size: 1rem; }
 .directions-link { display: inline-flex; margin-top: 12px; color: var(--coral-deep); font-weight: 700; }
 
 /* Portfolio */
+.case-summary {
+  margin: 0 0 var(--space-5);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  font-size: 0.875rem;
+}
+.case-summary dt {
+  color: var(--color-primary-d);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.case-summary dd {
+  color: var(--color-muted);
+  margin: 0;
+  line-height: 1.45;
+}
+.case-summary dd:last-child { color: var(--color-ink); font-weight: 600; }
+
 .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
 .filter-btn { border: 1px solid var(--line); background: var(--white); color: var(--muted); padding: 9px 18px; border-radius: 999px; font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; transition: color .2s ease, border-color .2s ease, background .2s ease; }
 .filter-btn:hover { color: var(--coral-deep); border-color: var(--coral); }
