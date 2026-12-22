@@ -607,6 +607,63 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .btn, .nav-link, .filter-btn, .carousel-arrow, .carousel-dot, .testimonial, .project-card, .team-card, .value-card, .price-card, .step, .price-card, .promo-badge { transition: none !important; }
 }
 
+/* Dark mode (prefers-color-scheme: dark) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --coral: #ff6b6b;
+    --coral-deep: #ff4a42;
+    --green-deep: #e0f2fe;
+    --cream: #0a192f;
+    --white: #0a192f;
+    --ink: #e0f2fe;
+    --muted: rgba(224, 242, 254, 0.7);
+    --line: rgba(224, 242, 254, 0.14);
+    --line-soft: rgba(224, 242, 254, 0.08);
+    --surface: #0a192f;
+    --surface-warm: rgba(25, 33, 42, 0.48);
+    --surface-green: rgba(224, 242, 254, 0.08);
+    --shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  }
+  body {
+    color: var(--ink);
+    background: var(--cream);
+    background-image: radial-gradient(at 20% 20%, rgba(255, 107, 107, 0.04) 0, transparent 50%), radial-gradient(at 80% 80%, rgba(224, 242, 254, 0.04) 0, transparent 50%);
+  }
+  .site-header, .site-footer {
+    background: var(--green-deep);
+    color: var(--cream);
+  }
+  .site-footer .footer-links a, .site-footer .footer-contact li, .site-footer p {
+    color: rgba(246, 241, 237, 0.65);
+  }
+  .site-footer a:hover {
+    color: var(--coral);
+  }
+  .btn-ghost {
+    border-color: var(--line);
+    color: var(--ink);
+    background: var(--white);
+  }
+  .btn-ghost:hover {
+    border-color: var(--coral);
+    color: var(--coral-deep);
+  }
+  .btn-light {
+    background: var(--cream);
+    color: var(--green-deep);
+  }
+  .btn-outline-light {
+    border-color: rgba(246, 241, 237, 0.36);
+    color: var(--cream);
+  }
+  .btn-outline-light:hover {
+    background: rgba(246, 241, 237, 0.14);
+  }
+  .nav-menu {
+    background: var(--white);
+  }
+}
+
 @keyframes fade-in-up {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: none; }
